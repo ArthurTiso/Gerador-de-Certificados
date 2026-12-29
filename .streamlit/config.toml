@@ -1,0 +1,22 @@
+# Aparência do aplicativo: tons de azul suaves, para o destaque ficar com o certificado.
+
+[theme]
+font = "sans-serif"
+headingFont = "serif"
+headingFontSizes = ["1.75rem", "1.5rem", "1.25rem"]
+baseRadius = "0.5rem"
+showWidgetBorder = true
+
+[theme.light]
+primaryColor = "#46759F"
+backgroundColor = "#EDF1F5"
+secondaryBackgroundColor = "#FAFBFC"
+textColor = "#3A4855"
+borderColor = "#D9E1E9"
+
+[theme.dark]
+primaryColor = "#3A7FBD"
+backgroundColor = "#0F1720"
+secondaryBackgroundColor = "#18232F"
+textColor = "#E6ECF2"
+borderColor = "#2C3B4A"
