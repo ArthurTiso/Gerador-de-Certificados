@@ -7,7 +7,7 @@ Em vez de editar cada certificado manualmente, o sistema insere automaticamente 
 
 Seus resultados podem ser exportados como PDF individuais ou um único PDF para impressão.
 
-<img width="1780" height="937" alt="image" src="https://github.com/user-attachments/assets/29321f72-ae03-4a6f-bb74-ce97b8261041" />
+![Tela do Gerador de Certificados: painel de controles à esquerda e certificado à direita](docs/tela.png)
 
 
 ---
@@ -17,7 +17,7 @@ Seus resultados podem ser exportados como PDF individuais ou um único PDF para 
 O usuário envia uma imagem modelo do certificado.  
 Em seguida, escolhe a origem dos nomes:
 - **Planilha (.xlsx / .csv):** um arquivo com uma coluna chamada `nome`, seguida pelo nome dos alunos. Se a coluna não existir, a primeira coluna é usada. Em CSV, o separador (`;` ou `,`) é detectado automaticamente.
-- **Digitar manualmente:** digite um nome e aperte **Enter** para adicioná-lo à lista. Nomes podem ser removidos individualmente ou a lista inteira pode ser limpa.
+- **Digitar nomes:** digite um nome e aperte **Enter** para adicioná-lo à lista. Nomes podem ser removidos individualmente ou a lista inteira pode ser limpa.
 
 O aplicativo ajusta automaticamente o tamanho e posição dos nomes conforme as configurações que o usuário realizar.  
 É possível pré-visualizar o resultado final.  
